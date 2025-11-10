@@ -26,6 +26,7 @@ const DisplayName = () => {
         <label>
           First Name:{" "}
           <input
+            type="text"
             name="firstName"
             value={firstName}
             onChange={handleFirstName}
@@ -35,6 +36,7 @@ const DisplayName = () => {
         <label>
           Last Name:{" "}
           <input
+            type="text"
             name="lastName"
             value={lastName}
             onChange={handleLastName}
